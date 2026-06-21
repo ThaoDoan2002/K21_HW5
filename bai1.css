@@ -1,0 +1,58 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 10px;
+}
+
+body {
+    font-family: Roboto, sans-serif;
+    line-height: 1.5;
+    font-size: 1.6rem;
+}
+
+img {
+    max-width: 100%;
+}
+
+.about-us {
+    margin-top: 50px;
+}
+
+.about-us .title {
+    text-align: center;
+}
+
+.about-us img {
+    width: 448px;
+    height: 448px;
+    object-fit: cover;
+}
+
+.about-us .inner {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    justify-content: center;
+}
+
+.about-us .inner .item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    width: 448px;
+    height: 448px;
+}
+
+.about-us .label {
+    color: #BB7E52;
+}
+
+.about-us .desc {
+    margin-top: 10px;
+    font-size: 3.2rem;
+}
